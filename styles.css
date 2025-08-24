@@ -1,0 +1,134 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 700px;
+        }
+        
+        #quiz-container, #score-container {
+            background-color: #111;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(202, 252, 0, 0.2);
+        }
+        
+        #score-container {
+            text-align: center;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        h1, h2 {
+            color: #cafc00;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        #question {
+            font-size: 20px;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+        
+        #options {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        #options button {
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #222;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: left;
+            border: 1px solid #444;
+            transition: all 0.2s;
+        }
+        
+        #options button:hover {
+            background-color: #333;
+        }
+        
+        #options button.correct {
+            background-color: #2e7d32;
+            color: white;
+        }
+        
+        #options button.incorrect {
+            background-color: #c62828;
+            color: white;
+        }
+        
+        #options button:disabled {
+            cursor: not-allowed;
+        }
+        
+        #next-button, #restart-button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            background-color: #cafc00;
+            color: #000;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+            display: block;
+            margin: 0 auto;
+        }
+        
+        #next-button:hover, #restart-button:hover {
+            background-color: #a8d900;
+        }
+        
+        #next-button:disabled {
+            background-color: #666;
+            color: #999;
+            cursor: not-allowed;
+        }
+        
+        #score {
+            font-size: 24px;
+            margin: 20px 0;
+            color: #cafc00;
+        }
+        
+        #welcome-container {
+            background-color: #111;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(202, 252, 0, 0.2);
+        }
+        
+        #start-button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            background-color: #cafc00;
+            color: #000;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 20px;
+        }
